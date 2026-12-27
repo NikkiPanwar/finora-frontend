@@ -1,0 +1,83 @@
+.filter-sidebar {
+    background: #eee9df;
+    padding: 25px 20px;
+    border: 1px solid #e2dbcf;
+    position: sticky;
+    top: 25px;
+}
+
+.filter-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+
+.filter-heading h3 {
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.filter-heading button {
+    background: none;
+    border: none;
+    color: #897c6b;
+    cursor: pointer;
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+.filter-group {
+    border-top: 1px solid #d8d0c3;
+    padding: 16px 0;
+}
+
+.filter-title {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background: none;
+    border: none;
+    color: #302c26;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.filter-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 16px;
+}
+
+.filter-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: #746c61;
+    cursor: pointer;
+}
+
+.filter-option input {
+    accent-color: #6e5c49;
+    cursor: pointer;
+}
+
+.price-filter {
+    padding-top: 15px;
+}
+
+.price-filter input {
+    width: 100%;
+    accent-color: #6e5c49;
+}
+
+.price-filter p {
+    font-size: 12px;
+    color: #746c61;
+    margin-top: 10px;
+}

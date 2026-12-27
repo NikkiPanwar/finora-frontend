@@ -4,7 +4,7 @@ import banner2 from "../assets/images/banner2.png";
 import banner3 from "../assets/images/banner3.png";
 
   
-const menProducts = [
+export const menProducts = [
     {
         id: 1,
         name: "Men's T-Shirt",
@@ -39,7 +39,7 @@ const menProducts = [
     }
 ];
 
-const womenProducts=[{
+export const womenProducts=[{
         id:1,
         name:"Women's T-Shirt",
         price:399,
@@ -74,7 +74,7 @@ const womenProducts=[{
     
 ]
 
-const kidsProducts = [
+export const kidsProducts = [
     {
         id: 9,
         name: "Boys T-Shirt",
@@ -109,7 +109,7 @@ const kidsProducts = [
     }
 ];
 
-const otherProducts=[
+export const otherProducts=[
 
     {
         id:1,
