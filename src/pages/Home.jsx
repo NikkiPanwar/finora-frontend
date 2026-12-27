@@ -1,11 +1,15 @@
 import Navbar from "../components/Navbar";
+import HeroBanner from "../components/HeroBanner";
+import AllProducts from "../components/AllProducts";
 
 function Home() {
 
 
     return (
         <div>
-            <Navbar/>
+            <Navbar />
+            <HeroBanner />
+            <AllProducts/>
         </div>
     );
 
