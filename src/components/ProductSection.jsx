@@ -1,8 +1,9 @@
 import ProductCard from "./ProductCard";
 import "../global-css-file/ProductSection.css"
+import {Link} from "react-router-dom";
 
 
-function ProductSection({ title, description, products }) {
+function ProductSection({ title, description, products, viewLink }) {
 
     return (
         <section className="product-section">
@@ -11,9 +12,9 @@ function ProductSection({ title, description, products }) {
                     <h2>{title}</h2>
                     <p>{description}</p>
                 </div>
-                <button className="view-all-button" type="button">
+                <Link to ={viewLink} className="view-all-button">
                     View All
-                </button>
+                </Link>
             </div>
 
             <div className="product-grid">

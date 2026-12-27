@@ -49,7 +49,7 @@ const womenProducts=[{
     },
     {
         id:2,
-        name:"Casual Shirt",
+        name:"Casual test",
         price:799,
         oldPrice:1299,
         discount:38,
@@ -57,7 +57,7 @@ const womenProducts=[{
     },
     {
         id:3,
-        name:"Denim Jeans",
+        name:"fff",
         price:1099,
         oldPrice:1999,
         discount:45,
@@ -65,7 +65,7 @@ const womenProducts=[{
     },
     {
         id:4,
-        name:"Sports Shoes",
+        name:"aaaa",
         price:1499,
         oldPrice:2499,
         discount:40,
@@ -151,29 +151,33 @@ function AllProducts() {
 
     return (
         <>
-
+        
             <ProductSection
                 title="Men's Collection"
                 description="Upgrade your style with the latest trends."
                 products={menProducts}
+                viewLink="/men"
             />
 
             <ProductSection
                 title="Women's Collection"
                 description="style elegant, style stylish."
                 products={womenProducts}
+                viewLink="/women"
             />
 
             <ProductSection
                 title="Kid's Collection"
                 description="Cute styles for little fashion lovers."
                 products={kidsProducts}
+                viewLink="/kid"
             />
 
             <ProductSection
                 title="other's Collection"
                 description="Cute styles for love once"
                 products={otherProducts}
+                viewLink="/other"
             />
 
         </>

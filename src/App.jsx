@@ -12,6 +12,9 @@ function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
         <Route path="/home" element ={<Home/>}/>
+        <Route path="/men" element={<MensCollection/>}/>
+        <Route path="/women" element={<WomensCollection/>}/>
+        <Route path ="/kid" element={<KidsCollection/>}/>
       </Routes>
     </BrowserRouter>
   )
