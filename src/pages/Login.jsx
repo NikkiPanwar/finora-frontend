@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 function Login() {
 
@@ -31,7 +31,7 @@ function Login() {
                     <button type="button" onClick={() => navigate("/home")}>Login</button>
                 </form>
                 <p>Don't have account?</p>
-                <a href="/signup">Register</a>
+                <Link to="/signup">Register</Link>
             </div>
         </div>
     );

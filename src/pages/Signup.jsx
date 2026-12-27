@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function Signup() {
 
     return (
@@ -8,7 +10,7 @@ function Signup() {
                 <form>
                     <div className="form-group">
                         <label>Name</label>
-                        <input type="name" placeholder="enter your full name" />
+                        <input type="text" placeholder="enter your full name" />
                     </div>
 
                     <div className="form-group">
@@ -23,7 +25,7 @@ function Signup() {
 
                     <div className="form-group">
                         <label>Confirm Password</label>
-                        <input type="confirm" placeholder="enter confirm password" />
+                        <input type="password" placeholder="enter confirm password" />
                     </div>
 
                     <div className="form-options">
@@ -36,7 +38,7 @@ function Signup() {
                     <button type="submit">Signup</button>
                 </form>
                 <p>Already have an account?</p>
-                <a href="/login">Login</a>
+                <Link to="/login">Login</Link>
             </div>
         </div>
     );
