@@ -10,6 +10,7 @@ import ProductDetailsPage from "./pages/ProductDetailsPage";
 import Checkout from "./pages/Checkout";
 import CartDrawer from "./components/cart/CartDrawer";
 import { useCart } from "./context/CartContext";
+import ReturnExchange from "./pages/ReturnExchange";
 
 
 function App() {
@@ -28,6 +29,7 @@ function App() {
         <Route path="/other" element={<OthersCollection />} />
         <Route path="/product/:productId" element={<ProductDetailsPage />} />
         <Route path="/checkout" element={<Checkout />} />
+        <Route path="/return-exchange" element={<ReturnExchange />} />
       </Routes>
       <CartDrawer isOpen={isCartOpen} onClose={closeCart} />
     </BrowserRouter>
