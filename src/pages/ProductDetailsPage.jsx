@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { useParams } from "react-router-dom";
 import ProductGallery from "../components/product-detail/ProductGallery";
 import ProductInfo from "../components/product-detail/ProductInfo";
@@ -13,6 +14,9 @@ import banner3 from "../assets/images/banner3.png";
 function ProductDetailsPage() {
 
     const { id } = useParams();
+    const [selectedSize, setSelectedSize] = useState("S");
+    const [selectedColor, setSelectedColor] = useState("Beige");
+    const [quantity, setQuantity] = useState(1);
 
     const product = {
         id: 101,
@@ -50,8 +54,20 @@ function ProductDetailsPage() {
 
                 <div className="product-information-section">
                     <ProductInfo product={product} />
-                    <ProductOptions />
-                    <ProductActions />
+                    <ProductOptions
+                        selectedSize={selectedSize}
+                        setSelectedSize={setSelectedSize}
+                        selectedColor={selectedColor}
+                        setSelectedColor={setSelectedColor}
+                        quantity={quantity}
+                        setQuantity={setQuantity}
+                    />
+                    <ProductActions
+                        product={product}
+                        selectedSize={selectedSize}
+                        selectedColor={selectedColor}
+                        quantity={quantity}
+                    />
                     <ProductAccordion />
                 </div>
             </div>
