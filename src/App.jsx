@@ -7,9 +7,13 @@ import WomensCollection from "./pages/WomensCollection";
 import KidsCollection from "./pages/KidsCollection";
 import OthersCollection from "./pages/OthersCollection";
 import ProductDetailsPage from "./pages/ProductDetailsPage";
+import Checkout from "./pages/Checkout";
+import CartDrawer from "./components/cart/CartDrawer";
+import { useCart } from "./context/CartContext";
 
 
 function App() {
+  const { isCartOpen, closeCart } = useCart();
 
   return (
     <BrowserRouter>
@@ -23,7 +27,9 @@ function App() {
         <Route path="/kid" element={<KidsCollection />} />
         <Route path="/other" element={<OthersCollection />} />
         <Route path="/product/:productId" element={<ProductDetailsPage />} />
+        <Route path="/checkout" element={<Checkout />} />
       </Routes>
+      <CartDrawer isOpen={isCartOpen} onClose={closeCart} />
     </BrowserRouter>
   )
 }

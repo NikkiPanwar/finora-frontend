@@ -1,0 +1,380 @@
+/* ==============================
+   CHECKOUT PAGE
+================================ */
+
+.checkout-page {
+    min-height: 100vh;
+    background: #faf9f7;
+    padding: 40px 6%;
+    color: #222;
+    font-family: inherit;
+}
+
+.checkout-container {
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* Header */
+
+.checkout-header {
+    margin-bottom: 35px;
+}
+
+.checkout-header h1 {
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.checkout-header p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Main Layout */
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+/* Common Section */
+
+.checkout-section {
+    background: #fff;
+    padding: 28px;
+    margin-bottom: 22px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+}
+
+.checkout-section h2 {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+/* Form */
+
+.checkout-form {
+    width: 100%;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-group.full-width {
+    grid-column: span 2;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+    border-radius: 3px;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #222;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 85px;
+}
+
+/* Payment Method */
+
+.payment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    border: 1px solid #e5e5e5;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.payment-option:hover {
+    border-color: #222;
+}
+
+.payment-option input {
+    accent-color: #222;
+}
+
+.payment-option label {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Order Summary */
+
+.order-summary {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    padding: 25px;
+    position: sticky;
+    top: 25px;
+}
+
+.order-summary h2 {
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+/* Order Item */
+
+.order-item {
+    display: flex;
+    gap: 15px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.order-item img {
+    width: 85px;
+    height: 105px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.order-item-details {
+    flex: 1;
+}
+
+.order-item-details h4 {
+    font-size: 14px;
+    margin: 5px 0 8px;
+    font-weight: 600;
+}
+
+.order-item-details p {
+    font-size: 12px;
+    color: #777;
+    margin: 5px 0;
+}
+
+/* Price Details */
+
+.price-details {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #666;
+}
+
+.price-row.total {
+    border-top: 1px solid #ddd;
+    padding-top: 18px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #222;
+}
+
+/* Place Order Button */
+
+.place-order-btn {
+    width: 100%;
+    padding: 16px;
+    margin-top: 25px;
+    background: #1c1c1c;
+    color: #fff;
+    border: 1px solid #1c1c1c;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.place-order-btn:hover {
+    background: #fff;
+    color: #1c1c1c;
+}
+
+/* Security Text */
+
+.checkout-security {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    margin-top: 18px;
+}
+
+/* Empty Cart */
+
+.checkout-empty {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fff;
+    border: 1px solid #eee;
+}
+
+.checkout-empty h2 {
+    margin-bottom: 10px;
+}
+
+.checkout-empty p {
+    color: #777;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 900px) {
+
+    .checkout-layout {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .order-summary {
+        position: static;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .checkout-page {
+        padding: 25px 15px;
+    }
+
+    .checkout-header h1 {
+        font-size: 24px;
+    }
+
+    .checkout-section {
+        padding: 20px 15px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-group.full-width {
+        grid-column: span 1;
+    }
+
+    .order-summary {
+        padding: 20px 15px;
+    }
+
+}
+
+/* Order Confirmation */
+
+.order-confirmation {
+    max-width: 520px;
+    margin: 40px auto;
+    border-radius: 5px;
+}
+
+.confirmation-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: #1c1c1c;
+    color: #fff;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.confirmation-details {
+    margin: 28px 0 8px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    text-align: left;
+}
+
+
+.payment-details {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f8f6f2;
+    border: 1px solid #e5e0d8;
+}
+
+.payment-details h3 {
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+
+.payment-details p {
+    color: #777;
+    font-size: 13px;
+}
+
+.upi-apps {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+
+.upi-apps span {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    font-size: 12px;
+}
+
+.payment-details input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    outline: none;
+}

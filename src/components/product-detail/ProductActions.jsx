@@ -1,17 +1,23 @@
 
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
+import { useCart } from "../../context/CartContext";
 import "../../global-css-file/ProductAction.css";
 
-function ProductActions() {
+function ProductActions({ product, selectedSize, selectedColor, quantity }) {
 
     const [isWishlisted, setIsWishlisted] = useState(false);
+    const { addToCart, openCart } = useCart();
+    const navigate = useNavigate();
 
     const handleAddToCart = () => {
-        alert("Product added to cart!");
+        addToCart(product, selectedSize, selectedColor, quantity);
+        openCart();
     };
 
     const handleBuyNow = () => {
-        alert("Redirecting to checkout!");
+        addToCart(product, selectedSize, selectedColor, quantity);
+        navigate("/checkout");
     };
 
     return (

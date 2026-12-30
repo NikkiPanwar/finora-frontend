@@ -1,8 +1,14 @@
 
-import { useState } from "react";
 import "../../global-css-file/ProductOptions.css";
 
-function ProductOptions() {
+function ProductOptions({
+    selectedSize,
+    setSelectedSize,
+    selectedColor,
+    setSelectedColor,
+    quantity,
+    setQuantity
+}) {
 
     const sizes = ["XS", "S", "M", "L", "XL", "XXL"];
 
@@ -12,10 +18,6 @@ function ProductOptions() {
         { name: "Brown", code: "#795548" },
         { name: "White", code: "#F5F2EC" }
     ];
-
-    const [selectedSize, setSelectedSize] = useState("S");
-    const [selectedColor, setSelectedColor] = useState("Beige");
-    const [quantity, setQuantity] = useState(1);
 
     return (
         <div className="product-options">

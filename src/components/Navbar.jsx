@@ -8,8 +8,10 @@ import {
 } from "lucide-react";
 
 import "../global-css-file/Navbar.css";
+import { useCart } from "../context/CartContext";
 
 function Navbar() {
+    const { openCart, cartCount } = useCart();
     return (
         <>
             <header className="navbar">
@@ -43,9 +45,16 @@ function Navbar() {
                         <span>Wishlist</span>
                     </Link>
 
-                    <Link to="/cart" className="nav-action">
+                    <Link
+                        to="/cart"
+                        className="nav-action"
+                        onClick={(e) => {
+                            e.preventDefault();
+                            openCart();
+                        }}
+                    >
                         <ShoppingCart size={22} />
-                        <span>Cart</span>
+                        <span>Cart ({cartCount})</span>
                     </Link>
 
                 </div>
