@@ -1,0 +1,98 @@
+.product-info {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    color: #222;
+}
+
+/* Product Title */
+
+.product-title-section h1 {
+    font-size: 27px;
+    font-weight: 500;
+    margin: 0 0 10px;
+    letter-spacing: -0.5px;
+}
+
+.product-rating {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+}
+
+.product-rating span:first-child {
+    color: #c49a55;
+    font-size: 17px;
+}
+
+.review-count {
+    color: #888;
+}
+
+/* Price Section */
+
+.product-price-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.current-price {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.original-price {
+    font-size: 15px;
+    color: #999;
+    text-decoration: line-through;
+}
+
+.discount {
+    font-size: 12px;
+    color: #a66c35;
+    font-weight: 600;
+}
+
+.tax-info {
+    color: #888;
+    font-size: 12px;
+    margin: -12px 0 0;
+}
+
+/* Delivery */
+
+.delivery-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: #f8f7f5;
+    border-radius: 6px;
+}
+
+.delivery-icon {
+    font-size: 22px;
+}
+
+.delivery-title {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0 0 4px;
+}
+
+.delivery-date {
+    font-size: 12px;
+    color: #777;
+    margin: 0;
+}
+
+/* Description */
+
+.product-short-description {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #777;
+}

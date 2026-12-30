@@ -1,0 +1,53 @@
+.product-accordion {
+    width: 100%;
+    margin-top: 15px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.accordion-item {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.accordion-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 19px 0;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    color: #222;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.accordion-icon {
+    font-size: 21px;
+    font-weight: 400;
+}
+
+.accordion-content {
+    padding: 0 0 18px;
+    animation: accordionFade 0.25s ease;
+}
+
+.accordion-content p {
+    margin: 0;
+    color: #777;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+@keyframes accordionFade {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}   

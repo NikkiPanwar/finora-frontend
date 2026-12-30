@@ -1,15 +1,18 @@
-import {Heart} from "lucide-react";
+import { Heart } from "lucide-react";
 import "../global-css-file/ProductCard.css"
+import { Link } from "react-router-dom";
 
-function ProductCard({product}){
+function ProductCard({ product }) {
 
-    return(
+    return (
         <div className="product-card">
             <div className="product-image">
-                <img src={product.image} alt={product.name}/>
+                <Link to={`/product/${product.id}`}>
+                    <img src={product.image} alt={product.name} />
+                </Link>
 
                 <button className="wishlist-button" type="button">
-                    <Heart size={20}/>
+                    <Heart size={20} />
                 </button>
             </div>
 
