@@ -9,6 +9,7 @@ import "../global-css-file/ProductDetailsPage.css";
 import banner1 from "../assets/images/banner1.png";
 import banner2 from "../assets/images/banner2.png";
 import banner3 from "../assets/images/banner3.png";
+import { Link } from "react-router-dom"
 
 
 function ProductDetailsPage() {
@@ -35,13 +36,19 @@ function ProductDetailsPage() {
     return (
         <main className="product-details-page">
             <div className="product-breadcrumb">
-                <span>Home</span>
-                <span>/</span>
-                <span>Women</span>
-                <span>/</span>
-                <span>Blazers</span>
-                <span>/</span>
-                <strong>{product.name}</strong>
+                <Link to="/home" className="back-home">
+                    <span>Home</span>
+                    <span>/</span>
+                </Link>
+                <Link to="/women" className="back-home">
+                    <span>Women</span>
+                    <span>/</span>
+                </Link>
+                <Link to="/home" className="back-home">
+                    <span>Blazers</span>
+                    <span>/</span>
+                    <strong>{product.name}</strong>
+                </Link>
             </div>
 
             <div className="product-details-layout">
