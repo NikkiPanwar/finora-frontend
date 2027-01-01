@@ -4,7 +4,7 @@ import {
     Search,
     UserRound,
     Heart,
-    ShoppingCart
+    ShoppingCart, Package
 } from "lucide-react";
 
 import "../global-css-file/Navbar.css";
@@ -55,6 +55,11 @@ function Navbar() {
                     >
                         <ShoppingCart size={22} />
                         <span>Cart ({cartCount})</span>
+                    </Link>
+
+                    <Link to="/my-orders" className="nav-action">
+                        <Package size={22} />
+                        <span>Orders</span>
                     </Link>
 
                 </div>

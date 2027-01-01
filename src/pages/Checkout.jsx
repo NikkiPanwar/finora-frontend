@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useCart } from "../context/CartContext";
 import "../global-css-file/Checkout.css";
+import { Link } from "react-router-dom";
 
 function Checkout() {
     const { cartItems, cartTotal, clearCart } = useCart();
@@ -51,7 +52,7 @@ function Checkout() {
         });
     };
 
-    
+
     const openRazorpayCheckout = async () => {
         try {
             setIsProcessing(true);
@@ -82,7 +83,7 @@ function Checkout() {
                 },
 
                 handler: function (paymentResponse) {
-            
+
                     alert("Razorpay test checkout completed. Backend verification is still required.");
 
                     console.log("Razorpay response:", paymentResponse);
@@ -245,6 +246,10 @@ function Checkout() {
     return (
         <main className="checkout-page">
             <div className="checkout-container">
+
+                <Link to="/women" className="back-home">
+                    Back to Home
+                </Link>
 
                 <div className="checkout-header">
                     <h1>Checkout</h1>
